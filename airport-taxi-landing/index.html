@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Airport Taxi Service | Fast Pickup & Drop</title>
+  <meta name="description" content="Reliable airport taxi pickup and drop service. Fixed pricing, clean cars, verified drivers, 24/7 support." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <div class="brand">
+        <div class="brand__logo">AVA</div>
+        <div class="brand__name">
+          <strong>AVA Airport Taxi</strong>
+          <span>Pickup • Drop • Transfers</span>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#fleet">Fleet</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header__cta">
+        <a class="btn btn--ghost" href="tel:+919876543210">Call</a>
+        <a class="btn btn--primary" href="https://wa.me/919876543210?text=Hi%20I%20want%20to%20book%20an%20airport%20taxi" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu">☰</button>
+    </div>
+
+    <div class="mobileNav" id="mobileNav" hidden>
+      <a href="#services">Services</a>
+      <a href="#fleet">Fleet</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <div class="mobileNav__cta">
+        <a class="btn btn--ghost" href="tel:+919876543210">Call</a>
+        <a class="btn btn--primary" href="https://wa.me/919876543210?text=Hi%20I%20want%20to%20book%20an%20airport%20taxi" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <p class="badge">⭐ 4.8/5 Rated • 1500+ Happy Customers</p>
+          <h1>Reliable Airport Taxi & Transfer Service</h1>
+          <p class="muted">
+            On-time pickup, clean cars, verified drivers & 24/7 support. Book your airport ride in just 2 minutes.
+          </p>
+
+          <div class="hero__bullets">
+            <div class="chip">✅ Fixed Pricing — No Hidden Charges</div>
+            <div class="chip">✅ 24/7 Airport Pickup & Drop</div>
+            <div class="chip">✅ Safe & Verified Drivers</div>
+          </div>
+
+          <div class="hero__buttons">
+            <a class="btn btn--primary" href="#contact">Book Now</a>
+            <a class="btn btn--ghost" href="https://wa.me/919876543210?text=Hi%20I%20want%20to%20book%20an%20airport%20taxi" target="_blank" rel="noopener">WhatsApp Us</a>
+          </div>
+
+          <div class="trustbar">
+            <div class="trustbar__item">✅ 24/7 Support</div>
+            <div class="trustbar__item">✅ On-time Guarantee</div>
+            <div class="trustbar__item">✅ Free Cancellation</div>
+            <div class="trustbar__item">✅ GPS Enabled Cars</div>
+          </div>
+        </div>
+
+        <div class="card card--form">
+          <h2>Quick Booking Request</h2>
+          <p class="muted small">Submit your details and we will call you back in 5–10 minutes.</p>
+
+          <form class="form" id="bookingForm">
+            <div class="form__row">
+              <label>Name</label>
+              <input required name="name" placeholder="Your name" />
+            </div>
+            <div class="form__row">
+              <label>Phone</label>
+              <input required name="phone" placeholder="+91 XXXXX XXXXX" />
+            </div>
+            <div class="form__row">
+              <label>Pickup Location</label>
+              <input required name="pickup" placeholder="Airport / Hotel / Location" />
+            </div>
+            <div class="form__row">
+              <label>Drop Location</label>
+              <input required name="drop" placeholder="Your destination" />
+            </div>
+            <div class="form__row">
+              <label>Date & Time</label>
+              <input name="datetime" placeholder="Today 6:30 PM" />
+            </div>
+
+            <button class="btn btn--primary btn--block" type="submit">Send Request</button>
+
+            <p class="muted tiny">
+              *Demo form: In WordPress, connect to Contact Form 7 / WPForms.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head">
+          <h2>Our Services</h2>
+          <p class="muted">Reliable and comfortable airport rides for individuals, families, and corporate customers.</p>
+        </div>
+
+        <div class="grid grid--4">
+          <div class="card">
+            <h3>Airport Pickup</h3>
+            <p class="muted">Meet & greet pickup from airport terminals.</p>
+          </div>
+          <div class="card">
+            <h3>Airport Drop</h3>
+            <p class="muted">On-time drop so you never miss a flight.</p>
+          </div>
+          <div class="card">
+            <h3>Local Transfers</h3>
+            <p class="muted">City rides, hotel pickup/drop, meetings.</p>
+          </div>
+          <div class="card">
+            <h3>Outstation Trip</h3>
+            <p class="muted">One-way / round trip with flexible hours.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2>Why Choose Us?</h2>
+          <p class="muted">Professional service with safety, comfort and transparent pricing.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <div class="card">
+            <h3>🕒 Always On Time</h3>
+            <p class="muted">Experienced drivers & live tracking.</p>
+          </div>
+          <div class="card">
+            <h3>🧼 Clean & Sanitized Cars</h3>
+            <p class="muted">Hygiene maintained for every ride.</p>
+          </div>
+          <div class="card">
+            <h3>🧑‍✈️ Verified Drivers</h3>
+            <p class="muted">Background-checked and trained drivers.</p>
+          </div>
+          <div class="card">
+            <h3>💳 Multiple Payments</h3>
+            <p class="muted">UPI, cash, card and online payment options.</p>
+          </div>
+          <div class="card">
+            <h3>💰 Fixed Pricing</h3>
+            <p class="muted">No hidden charges. Transparent billing.</p>
+          </div>
+          <div class="card">
+            <h3>📍 Live Tracking</h3>
+            <p class="muted">Track your cab anytime for peace of mind.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="fleet">
+      <div class="container">
+        <div class="section__head">
+          <h2>Choose Your Vehicle</h2>
+          <p class="muted">Sedan, SUV and Tempo Traveller options available.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <div class="card">
+            <h3>Sedan</h3>
+            <ul class="list">
+              <li>Best for: 1–3 passengers</li>
+              <li>Baggage: 2–3 bags</li>
+              <li>Example: Dzire / Etios</li>
+            </ul>
+            <a class="btn btn--ghost btn--block" href="#contact">Book Sedan</a>
+          </div>
+          <div class="card">
+            <h3>SUV</h3>
+            <ul class="list">
+              <li>Best for: 4–6 passengers</li>
+              <li>Baggage: 4–5 bags</li>
+              <li>Example: Ertiga / Innova</li>
+            </ul>
+            <a class="btn btn--ghost btn--block" href="#contact">Book SUV</a>
+          </div>
+          <div class="card">
+            <h3>Tempo Traveller</h3>
+            <ul class="list">
+              <li>Best for: 8–12 passengers</li>
+              <li>Group travel / family trips</li>
+              <li>Comfortable long rides</li>
+            </ul>
+            <a class="btn btn--ghost btn--block" href="#contact">Book Traveller</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="pricing">
+      <div class="container">
+        <div class="section__head">
+          <h2>Airport Taxi Pricing (Starting From)</h2>
+          <p class="muted">Final price depends on distance & time. No hidden charges.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <div class="card price">
+            <h3>Sedan</h3>
+            <div class="price__value">₹799</div>
+            <ul class="list">
+              <li>Airport Pickup/Drop</li>
+              <li>AC Cab</li>
+              <li>Toll/Parking Extra*</li>
+            </ul>
+            <a class="btn btn--primary btn--block" href="#contact">Book Now</a>
+          </div>
+
+          <div class="card price price--featured">
+            <div class="badge badge--dark">Most Popular</div>
+            <h3>SUV</h3>
+            <div class="price__value">₹1199</div>
+            <ul class="list">
+              <li>Airport Pickup/Drop</li>
+              <li>Spacious luggage</li>
+              <li>Toll/Parking Extra*</li>
+            </ul>
+            <a class="btn btn--primary btn--block" href="#contact">Book Now</a>
+          </div>
+
+          <div class="card price">
+            <h3>Tempo Traveller</h3>
+            <div class="price__value">₹2499</div>
+            <ul class="list">
+              <li>Best for groups</li>
+              <li>Comfort seats</li>
+              <li>Airport Pickup/Drop</li>
+            </ul>
+            <a class="btn btn--primary btn--block" href="#contact">Book Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>What Our Customers Say</h2>
+          <p class="muted">Real feedback from airport pickup & drop customers.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <div class="card">
+            <p class="stars">⭐️⭐️⭐️⭐️⭐️</p>
+            <p>“Driver arrived before time. Smooth airport drop and very clean car.”</p>
+            <p class="muted small">— Rahul S.</p>
+          </div>
+          <div class="card">
+            <p class="stars">⭐️⭐️⭐️⭐️⭐️</p>
+            <p>“Best service! Fixed price and professional behaviour. Highly recommend.”</p>
+            <p class="muted small">— Priya M.</p>
+          </div>
+          <div class="card">
+            <p class="stars">⭐️⭐️⭐️⭐️⭐️</p>
+            <p>“Booked at midnight and got cab in 10 minutes. 24/7 support is great.”</p>
+            <p class="muted small">— Imran K.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="faq">
+      <div class="container">
+        <div class="section__head">
+          <h2>Frequently Asked Questions</h2>
+          <p class="muted">Quick answers before booking.</p>
+        </div>
+
+        <div class="faq">
+          <details open>
+            <summary>How do I book an airport taxi?</summary>
+            <p>Use the booking form or WhatsApp. We confirm within minutes.</p>
+          </details>
+          <details>
+            <summary>Are your drivers verified?</summary>
+            <p>Yes. Drivers are background-checked and trained for customer safety.</p>
+          </details>
+          <details>
+            <summary>Do you provide 24/7 service?</summary>
+            <p>Yes. We provide airport pickup/drop service 24/7 including night rides.</p>
+          </details>
+          <details>
+            <summary>What payment methods do you accept?</summary>
+            <p>UPI, cash, card and online payments.</p>
+          </details>
+          <details>
+            <summary>Can I cancel my booking?</summary>
+            <p>Yes. Free cancellation available (terms apply).</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="cta">
+          <div>
+            <h2>Book Your Airport Taxi Now</h2>
+            <p class="muted">Call, WhatsApp or submit a request. We’ll respond quickly.</p>
+
+            <div class="contactGrid">
+              <div class="contactItem">
+                <span class="muted tiny">Phone</span>
+                <a href="tel:+919876543210">+91 98765 43210</a>
+              </div>
+              <div class="contactItem">
+                <span class="muted tiny">WhatsApp</span>
+                <a target="_blank" rel="noopener" href="https://wa.me/919876543210?text=Hi%20I%20want%20to%20book%20an%20airport%20taxi">Chat on WhatsApp</a>
+              </div>
+              <div class="contactItem">
+                <span class="muted tiny">Email</span>
+                <a href="mailto:booking@yourdomain.com">booking@yourdomain.com</a>
+              </div>
+              <div class="contactItem">
+                <span class="muted tiny">City</span>
+                <span>Bangalore, India</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="cta__card">
+            <h3>Need instant booking?</h3>
+            <p class="muted small">Click WhatsApp button and send pickup/drop details.</p>
+            <a class="btn btn--primary btn--block" target="_blank" rel="noopener"
+              href="https://wa.me/919876543210?text=Hi%20I%20want%20to%20book%20an%20airport%20taxi.%0A%0APickup%3A%20%0ADrop%3A%20%0ADate%26Time%3A%20">Book on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <strong>AVA Airport Taxi</strong>
+        <p class="muted small">Reliable airport cab pickup & drop service. Clean cars, verified drivers and fixed pricing.</p>
+      </div>
+      <div>
+        <strong>Quick Links</strong>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div>
+        <strong>Contact</strong>
+        <a href="tel:+919876543210">+91 98765 43210</a>
+        <a target="_blank" rel="noopener" href="https://wa.me/919876543210?text=Hi%20I%20want%20to%20book%20an%20airport%20taxi">WhatsApp</a>
+      </div>
+    </div>
+    <div class="container footer__bottom muted tiny">© 2026 AVA Airport Taxi Service. All rights reserved.</div>
+  </footer>
+
+  <a class="floatingWA" target="_blank" rel="noopener"
+     href="https://wa.me/919876543210?text=Hi%20I%20want%20to%20book%20an%20airport%20taxi">
+    WhatsApp
+  </a>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
